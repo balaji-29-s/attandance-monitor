@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.attendance-sheet {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.sheet-header {
+  padding: 20px 30px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.sheet-header h1 {
+  color: #2c3e50;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.date-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.date-label {
+  font-weight: 500;
+  color: #495057;
+}
+
+.date-input {
+  padding: 8px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+}
+
+.date-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.attendance-table th {
+  background: #e9ecef;
+  padding: 12px 8px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+  white-space: nowrap;
+}
+
+.attendance-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #dee2e6;
+  vertical-align: middle;
+}
+
+.attendance-row:hover {
+  background-color: #f8f9fa;
+}
+
+.employee-id {
+  font-family: 'Courier New', monospace;
+  font-weight: 500;
+  min-width: 80px;
+}
+
+.employee-name {
+  font-weight: 500;
+  min-width: 150px;
+}
+
+.in-time, .last-out {
+  font-family: 'Courier New', monospace;
+  min-width: 70px;
+}
+
+.total-hours, .extra-time {
+  min-width: 100px;
+}
+
+.status {
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 12px;
+  min-width: 70px;
+}
+
+.status.present {
+  color: #28a745;
+}
+
+.status.absent {
+  color: #dc3545;
+}
+
+.punch-buttons {
+  text-align: center;
+  min-width: 60px;
+}
+
+.punch-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 50px;
+}
+
+.in-btn {
+  background: #28a745;
+  color: white;
+}
+
+.in-btn:hover {
+  background: #218838;
+  transform: translateY(-1px);
+}
+
+.out-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.out-btn:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+.punch-btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 10px;
+  }
+  
+  .sheet-header {
+    padding: 15px 20px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .date-picker {
+    justify-content: center;
+  }
+  
+  .attendance-table {
+    font-size: 12px;
+  }
+  
+  .attendance-table th,
+  .attendance-table td {
+    padding: 8px 4px;
+  }
+  
+  .punch-btn {
+    padding: 4px 8px;
+    font-size: 11px;
+    min-width: 40px;
+  }
+}

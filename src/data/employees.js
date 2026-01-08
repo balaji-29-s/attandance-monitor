@@ -1,0 +1,22 @@
+export const employees = [
+  { id: 'EMP001', name: 'John Smith' },
+  { id: 'EMP002', name: 'Sarah Johnson' },
+  { id: 'EMP003', name: 'Michael Brown' },
+  { id: 'EMP004', name: 'Emily Davis' },
+  { id: 'EMP005', name: 'David Wilson' },
+  { id: 'EMP006', name: 'Lisa Anderson' },
+  { id: 'EMP007', name: 'Robert Taylor' },
+  { id: 'EMP008', name: 'Jennifer Martinez' },
+  { id: 'EMP009', name: 'Christopher Lee' },
+  { id: 'EMP010', name: 'Amanda White' },
+  { id: 'EMP011', name: 'Matthew Garcia' },
+  { id: 'EMP012', name: 'Jessica Rodriguez' },
+  { id: 'EMP013', name: 'Daniel Thompson' },
+  { id: 'EMP014', name: 'Ashley Clark' },
+  { id: 'EMP015', name: 'James Lewis' },
+  { id: 'EMP016', name: 'Michelle Walker' },
+  { id: 'EMP017', name: 'Ryan Hall' },
+  { id: 'EMP018', name: 'Nicole Young' },
+  { id: 'EMP019', name: 'Kevin King' },
+  { id: 'EMP020', name: 'Stephanie Wright' }
+];
